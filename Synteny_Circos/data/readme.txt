@@ -1,0 +1,16 @@
+### Input files
+## ana.genes.synorths (input for synorths containing position of all Anastatica genes)
+## ana.single_copy.liberal.list (list of all single-copy synthenic genes discovered in Anastatica)
+## ana.homologs_pairs.tsv (file containing position of intragenomic homologous gene pairs)
+
+# 1. Filter genes into multi-copy, single-copy and non-syntenic genes
+# after that rename files 
+python filter_syntenic_genes.py 
+
+# 2. Count number of genes in wanted window size (default 100Kb)
+# Rename output for the circos
+python count_in_windows.py
+
+# 3. File ana.homologs_pairs.tsv already contain all information needed for creation of the link: extraction of coloumn 2, 3, 4, 6, 7, 8 is neeeded to convert it into Circos format.
+## Here I provide script for the colorization of the links based on highlights file if the links connect GB with same colour (same ACK)
+python colore_links_circos.py
