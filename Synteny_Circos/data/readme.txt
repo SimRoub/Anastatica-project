@@ -11,6 +11,6 @@ python filter_syntenic_genes.py
 # Rename output for the circos
 python count_in_windows.py
 
-# 3. File ana.homologs_pairs.tsv already contain all information needed for creation of the link: extraction of coloumn 2, 3, 4, 6, 7, 8 is neeeded to convert it into Circos format.
+# 3. File ana.homologs_pairs.tsv already contain all information needed for creation of the link: extraction only of coloumn 2, 3, 4, 6, 7, 8 is neeeded for convertion into Circos format.
 ## Here I provide script for the colorization of the links based on highlights file if the links connect GB with same colour (same ACK)
 python colore_links_circos.py
