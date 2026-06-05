@@ -10,7 +10,7 @@ The repository is divided into three sections: Gene_density_and_Wilcoxon_test (R
   - contains configuration file in which all links to other used file needed for circos are included. Briefly, in the main directory are also files needed for karyotype, chromosomal genomic blocks colors (Highlights) and text (Blocks), and also links file for connections of multiple copy genes.
   - Figure subfolder - contains result of the circos figure generation
   - etc subfolder - contains all settings that are not specified in main configuration file (brewer palletes, colors, ticks, ideogram and houskeeping) and plot cofiguration file for three heatmaps positioned between ideograms and links in the figure
-  - data subfolder - contains all input data and scripts needed for generation of files used for three heatmap traacks as well as colored links file and readme file with instruction
+  - data subfolder - contains all input data and scripts needed for generation of files used for three heatmap tracks as well as colored links file and readme file with instruction
 
 (3)  Fragmentation_Wilcoxon_figure
  - follows the same organisation of previous circos directory with exception of lack of links file and Blocks/Highlights file, which are not needed due to simplicity of the single-color ideograms and are instead coded in karyotype file
